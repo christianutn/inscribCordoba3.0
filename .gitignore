@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+
+# Build output
+dist/
+build/
+
+# Test coverage
+coverage/
+
+# OS metadata
+.DS_Store
+Thumbs.db
